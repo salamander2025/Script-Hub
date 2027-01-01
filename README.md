@@ -4,7 +4,7 @@ An unofficial Android companion for finding GameGuardian Lua listings. Search by
 
 ## Get the app
 
-[Download the latest release](https://github.com/salamander2025/Script-Hub/releases/latest). Install `ScriptHub-dev.apk` on Android 8 or later. The release also includes the matching source archive and SHA-256 checksum.
+[Download the latest APK](https://github.com/salamander2025/Script-Hub/releases/latest) for Android 8 or later. The [buildable source archive for v0.4.13](ScriptHub-source.zip) is available in this repository.
 
 **Root requirements:** Script Hub can search, preview, and save scripts without root. Running a downloaded script requires GameGuardian. GameGuardian needs root for its standard setup. See the [GameGuardian setup documentation](https://docs.gameguardian.net/help.html) for requirements and exceptions.
 
@@ -13,6 +13,7 @@ An unofficial Android companion for finding GameGuardian Lua listings. Search by
 1. Choose an app and open a listing. Tap a screenshot to enlarge it, then pinch to zoom.
 2. Tap **Download** for eligible files and choose a folder. If the listing requires its own download flow, open the source page.
 3. Open the saved Lua file from GameGuardian. Recent saves appear under **All sources → Downloads**.
+4. Tap the app version beside Script Hub to check for updates.
 
 Script Hub searches public listing metadata on GameGuardian and GitHub. Compatibility labels reflect publisher claims and available evidence. The app never runs a script automatically.
 
