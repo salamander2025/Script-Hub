@@ -13,3 +13,11 @@ An unofficial Android companion for finding GameGuardian Lua listings. Search by
 3. Open the saved Lua file from GameGuardian. Recent saves appear under **All sources → Downloads**.
 
 Script Hub searches public listing metadata on GameGuardian and GitHub. Compatibility labels reflect publisher claims and available evidence. The app never runs a script automatically.
+
+
+## Screenshots
+
+<p>
+  <img src="search-results.png" alt="Script Hub search results for Sonic Dash" width="300">
+  <img src="script-details.png" alt="Script Hub listing details with publisher screenshots and compatibility information" width="300">
+</p>
