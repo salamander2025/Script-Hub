@@ -6,6 +6,8 @@ An unofficial Android companion for finding GameGuardian Lua listings. Search by
 
 [Download the latest release](https://github.com/salamander2025/Script-Hub/releases/latest). Install `ScriptHub-dev.apk` on Android 8 or later. The release also includes the matching source archive and SHA-256 checksum.
 
+**Root requirements:** Script Hub can search, preview, and save scripts without root. Running a downloaded script requires GameGuardian. GameGuardian needs root for its standard setup. See the [GameGuardian setup documentation](https://docs.gameguardian.net/help.html) for requirements and exceptions.
+
 ## Use Script Hub
 
 1. Choose an app and open a listing. Tap a screenshot to enlarge it, then pinch to zoom.
@@ -14,10 +16,9 @@ An unofficial Android companion for finding GameGuardian Lua listings. Search by
 
 Script Hub searches public listing metadata on GameGuardian and GitHub. Compatibility labels reflect publisher claims and available evidence. The app never runs a script automatically.
 
-
 ## Screenshots
 
 <p>
-  <img src="search-results.png" alt="Script Hub search results for Sonic Dash" width="300">
-  <img src="script-details.png" alt="Script Hub listing details with publisher screenshots and compatibility information" width="300">
+  <img src="subway-search-results.png" alt="Script Hub search results for Subway Surfers" width="300">
+  <img src="subway-script-details.png" alt="Script Hub Subway Surfers listing showing features and publisher previews" width="300">
 </p>
