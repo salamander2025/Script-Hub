@@ -23,3 +23,13 @@ Script Hub searches public listing metadata on GameGuardian and GitHub. Compatib
   <img src="subway-search-results.png" alt="Script Hub search results for Subway Surfers" width="300">
   <img src="subway-script-details.png" alt="Script Hub Subway Surfers listing showing features and publisher previews" width="300">
 </p>
+
+
+## Quick demo
+
+A short phone recording showing Subway Surfers search results, publisher previews, and the download dialog.
+
+
+
+https://github.com/user-attachments/assets/7268296e-03ef-4c68-964d-9e089326c0c6
+
